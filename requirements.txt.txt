@@ -1,0 +1,2 @@
+streamlit
+# That's it! Your original script uses no external packages
